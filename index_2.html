@@ -1,0 +1,1449 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title data-i18n="meta.title">Internexus Danışmanlık — Devlet Teşvikleri, Hibe ve Yatırım Danışmanlığı</title>
+<meta name="description" data-i18n-attr="content" data-i18n="meta.desc" content="Internexus Danışmanlık; devlet teşvikleri, hibe programları, yatırım teşvik belgesi, Yeşil Mutabakat uyumu ve uluslararası fonlar alanında uçtan uca kurumsal danışmanlık sunar.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --navy:#0B2545;
+  --navy-700:#123A63;
+  --navy-600:#1B4B7D;
+  --teal:#1B98A6;
+  --teal-dark:#137683;
+  --teal-soft:#E6F5F7;
+  --ink:#16202E;
+  --body:#4A5A6E;
+  --muted:#7C8AA0;
+  --line:#E3E8EF;
+  --bg:#FFFFFF;
+  --bg-soft:#F6F8FB;
+  --radius:14px;
+  --shadow-sm:0 1px 2px rgba(11,37,69,.06),0 2px 8px rgba(11,37,69,.05);
+  --shadow-md:0 4px 12px rgba(11,37,69,.08),0 12px 32px rgba(11,37,69,.07);
+  --shadow-lg:0 12px 28px rgba(11,37,69,.10),0 32px 64px rgba(11,37,69,.10);
+  --maxw:1180px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:88px;-webkit-text-size-adjust:100%}
+body{
+  font-family:'Inter',-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Arial,sans-serif;
+  color:var(--body);background:var(--bg);line-height:1.65;font-size:16.5px;
+  -webkit-font-smoothing:antialiased;overflow-x:hidden;
+}
+img{max-width:100%;display:block}
+a{color:inherit;text-decoration:none}
+button,input,select,textarea{font:inherit;color:inherit}
+h1,h2,h3,h4{color:var(--ink);line-height:1.2;font-weight:700;letter-spacing:-.02em}
+.wrap{max-width:var(--maxw);margin:0 auto;padding:0 24px}
+.eyebrow{
+  display:inline-flex;align-items:center;gap:8px;font-size:12.5px;font-weight:700;
+  letter-spacing:.12em;text-transform:uppercase;color:var(--teal-dark);
+}
+.eyebrow::before{content:"";width:22px;height:2px;background:var(--teal);border-radius:2px}
+.section{padding:96px 0}
+.section--soft{background:var(--bg-soft)}
+.section-head{max-width:720px;margin-bottom:52px}
+.section-head.center{margin-left:auto;margin-right:auto;text-align:center}
+.section-head.center .eyebrow::before{display:none}
+.section-head h2{font-size:clamp(28px,4vw,42px);margin:14px 0 16px}
+.section-head p{font-size:17.5px;color:var(--muted)}
+
+/* ---------- Buttons ---------- */
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:9px;
+  padding:14px 26px;border-radius:10px;font-weight:600;font-size:15.5px;
+  border:1px solid transparent;cursor:pointer;transition:.22s ease;white-space:nowrap;
+}
+.btn--primary{background:var(--teal);color:#fff;box-shadow:0 4px 14px rgba(27,152,166,.32)}
+.btn--primary:hover{background:var(--teal-dark);transform:translateY(-2px);box-shadow:0 8px 22px rgba(27,152,166,.38)}
+.btn--navy{background:var(--navy);color:#fff}
+.btn--navy:hover{background:var(--navy-700);transform:translateY(-2px)}
+.btn--ghost{background:transparent;color:#fff;border-color:rgba(255,255,255,.32)}
+.btn--ghost:hover{background:rgba(255,255,255,.12);border-color:rgba(255,255,255,.5)}
+.btn--outline{background:#fff;color:var(--navy);border-color:var(--line)}
+.btn--outline:hover{border-color:var(--teal);color:var(--teal-dark)}
+.btn--lg{padding:16px 32px;font-size:16.5px}
+.btn svg{width:17px;height:17px;flex-shrink:0}
+
+/* ---------- Header ---------- */
+.header{
+  position:fixed;top:0;left:0;right:0;z-index:100;
+  transition:.28s ease;padding:16px 0;
+  background:rgba(11,37,69,0);
+}
+.header.scrolled{background:rgba(255,255,255,.92);backdrop-filter:blur(14px);box-shadow:0 1px 0 var(--line),0 6px 24px rgba(11,37,69,.06);padding:10px 0}
+.header__inner{display:flex;align-items:center;justify-content:space-between;gap:24px}
+.logo{display:flex;align-items:center;gap:11px;flex-shrink:0}
+.logo__mark{width:38px;height:38px;flex-shrink:0}
+.logo__text{display:flex;flex-direction:column;line-height:1.1}
+.logo__name{font-weight:800;font-size:19px;letter-spacing:-.03em;color:#fff;transition:.28s}
+.logo__sub{font-size:9.5px;letter-spacing:.16em;text-transform:uppercase;color:rgba(255,255,255,.62);font-weight:600;transition:.28s}
+.header.scrolled .logo__name{color:var(--navy)}
+.header.scrolled .logo__sub{color:var(--muted)}
+.nav{display:flex;align-items:center;gap:30px}
+.nav a{font-size:15px;font-weight:500;color:rgba(255,255,255,.86);transition:.2s;position:relative;padding:4px 0}
+.nav a::after{content:"";position:absolute;left:0;bottom:0;width:0;height:2px;background:var(--teal);transition:.25s;border-radius:2px}
+.nav a:hover::after{width:100%}
+.header.scrolled .nav a{color:var(--body)}
+.header.scrolled .nav a:hover{color:var(--navy)}
+.header__right{display:flex;align-items:center;gap:14px}
+.langs{display:flex;align-items:center;background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.2);border-radius:8px;padding:3px;transition:.28s}
+.header.scrolled .langs{background:var(--bg-soft);border-color:var(--line)}
+.lang-btn{
+  background:transparent;border:0;padding:5px 11px;border-radius:6px;cursor:pointer;
+  font-size:13px;font-weight:700;color:rgba(255,255,255,.7);transition:.2s;letter-spacing:.03em;
+}
+.header.scrolled .lang-btn{color:var(--muted)}
+.lang-btn.active{background:var(--teal);color:#fff}
+.header.scrolled .lang-btn.active{background:var(--navy);color:#fff}
+.burger{display:none;background:transparent;border:0;cursor:pointer;padding:8px;flex-direction:column;gap:5px}
+.burger span{display:block;width:22px;height:2px;background:#fff;border-radius:2px;transition:.25s}
+.header.scrolled .burger span{background:var(--navy)}
+
+/* ---------- Hero ---------- */
+.hero{
+  position:relative;min-height:100vh;display:flex;align-items:center;
+  background:linear-gradient(155deg,#0B2545 0%,#123A63 52%,#0F3054 100%);
+  padding:140px 0 90px;overflow:hidden;
+}
+.hero__grid-bg{
+  position:absolute;inset:0;opacity:.5;
+  background-image:linear-gradient(rgba(255,255,255,.045) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.045) 1px,transparent 1px);
+  background-size:64px 64px;
+  mask-image:radial-gradient(ellipse 80% 70% at 60% 40%,#000 20%,transparent 75%);
+  -webkit-mask-image:radial-gradient(ellipse 80% 70% at 60% 40%,#000 20%,transparent 75%);
+}
+.hero__glow{
+  position:absolute;width:760px;height:760px;border-radius:50%;
+  background:radial-gradient(circle,rgba(27,152,166,.28) 0%,transparent 65%);
+  top:-240px;right:-200px;filter:blur(20px);
+}
+.hero__glow2{
+  position:absolute;width:520px;height:520px;border-radius:50%;
+  background:radial-gradient(circle,rgba(27,152,166,.14) 0%,transparent 65%);
+  bottom:-200px;left:-160px;
+}
+.hero .wrap{position:relative;z-index:2}
+.hero__layout{display:grid;grid-template-columns:1.15fr .85fr;gap:64px;align-items:center}
+.hero__badge{
+  display:inline-flex;align-items:center;gap:9px;background:rgba(27,152,166,.16);
+  border:1px solid rgba(27,152,166,.34);color:#8FE3ED;padding:7px 15px;border-radius:100px;
+  font-size:13px;font-weight:600;margin-bottom:26px;
+}
+.hero__badge .dot{width:7px;height:7px;border-radius:50%;background:#34D3E3;box-shadow:0 0 0 4px rgba(52,211,227,.2)}
+.hero h1{
+  color:#fff;font-size:clamp(36px,5.2vw,60px);font-weight:800;letter-spacing:-.035em;
+  line-height:1.08;margin-bottom:24px;
+}
+.hero h1 .accent{
+  background:linear-gradient(100deg,#34D3E3,#7BE0EA);
+  -webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;
+}
+.hero p.lead{font-size:18.5px;color:rgba(255,255,255,.76);max-width:580px;margin-bottom:36px;line-height:1.72}
+.hero__cta{display:flex;gap:14px;flex-wrap:wrap;margin-bottom:44px}
+.hero__trust{display:flex;flex-wrap:wrap;gap:10px}
+.chip{
+  display:inline-flex;align-items:center;gap:7px;padding:7px 14px;border-radius:8px;
+  background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.13);
+  color:rgba(255,255,255,.8);font-size:13px;font-weight:500;
+}
+.chip svg{width:14px;height:14px;color:#34D3E3}
+.hero__card{
+  background:rgba(255,255,255,.055);border:1px solid rgba(255,255,255,.13);
+  border-radius:18px;padding:32px;backdrop-filter:blur(16px);box-shadow:0 24px 60px rgba(0,0,0,.24);
+}
+.hero__card h3{color:#fff;font-size:19px;margin-bottom:6px}
+.hero__card>p{color:rgba(255,255,255,.6);font-size:14.5px;margin-bottom:24px}
+.mini-list{display:flex;flex-direction:column;gap:2px}
+.mini-item{display:flex;align-items:flex-start;gap:13px;padding:13px 0;border-bottom:1px solid rgba(255,255,255,.08)}
+.mini-item:last-child{border-bottom:0}
+.mini-item__num{
+  width:26px;height:26px;border-radius:7px;background:rgba(27,152,166,.22);border:1px solid rgba(52,211,227,.3);
+  color:#7BE0EA;font-size:12px;font-weight:700;display:flex;align-items:center;justify-content:center;flex-shrink:0;margin-top:2px;
+}
+.mini-item__txt strong{display:block;color:#fff;font-size:14.5px;font-weight:600;margin-bottom:2px}
+.mini-item__txt span{color:rgba(255,255,255,.55);font-size:13px;line-height:1.5}
+
+/* ---------- Stats ---------- */
+.stats{background:var(--navy);border-top:1px solid rgba(255,255,255,.08);padding:0}
+.stats__grid{display:grid;grid-template-columns:repeat(4,1fr)}
+.stat{padding:40px 28px;text-align:center;border-right:1px solid rgba(255,255,255,.08)}
+.stat:last-child{border-right:0}
+.stat__num{font-size:clamp(28px,3.4vw,38px);font-weight:800;color:#fff;letter-spacing:-.03em;line-height:1;margin-bottom:9px}
+.stat__num em{font-style:normal;color:#34D3E3}
+.stat__label{font-size:13.5px;color:rgba(255,255,255,.58);font-weight:500}
+
+/* ---------- Services ---------- */
+.svc-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.svc{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:32px 28px;
+  transition:.28s ease;position:relative;overflow:hidden;display:flex;flex-direction:column;
+}
+.svc::before{content:"";position:absolute;top:0;left:0;right:0;height:3px;background:var(--teal);transform:scaleX(0);transform-origin:left;transition:.32s ease}
+.svc:hover{transform:translateY(-5px);box-shadow:var(--shadow-md);border-color:transparent}
+.svc:hover::before{transform:scaleX(1)}
+.svc__icon{
+  width:50px;height:50px;border-radius:12px;background:var(--teal-soft);
+  display:flex;align-items:center;justify-content:center;margin-bottom:20px;transition:.28s;
+}
+.svc__icon svg{width:24px;height:24px;color:var(--teal-dark);stroke-width:1.7}
+.svc:hover .svc__icon{background:var(--teal);}
+.svc:hover .svc__icon svg{color:#fff}
+.svc h3{font-size:19.5px;margin-bottom:11px}
+.svc p{font-size:14.8px;color:var(--muted);margin-bottom:18px;flex-grow:1}
+.svc ul{list-style:none;display:flex;flex-direction:column;gap:9px;margin-bottom:20px}
+.svc li{display:flex;align-items:flex-start;gap:9px;font-size:14px;color:var(--body)}
+.svc li svg{width:15px;height:15px;color:var(--teal);flex-shrink:0;margin-top:4px}
+.svc__link{font-size:14.5px;font-weight:600;color:var(--teal-dark);display:inline-flex;align-items:center;gap:6px;transition:.2s}
+.svc__link:hover{gap:11px}
+.svc__link svg{width:15px;height:15px}
+.svc--wide{grid-column:span 1}
+
+/* ---------- Sectors ---------- */
+.sec-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.sec-card{
+  background:#fff;border:1px solid var(--line);border-radius:12px;padding:24px;
+  display:flex;gap:16px;align-items:flex-start;transition:.25s;
+}
+.sec-card:hover{border-color:var(--teal);box-shadow:var(--shadow-sm);transform:translateY(-3px)}
+.sec-card__ic{width:42px;height:42px;border-radius:10px;background:var(--navy);display:flex;align-items:center;justify-content:center;flex-shrink:0}
+.sec-card__ic svg{width:20px;height:20px;color:#34D3E3;stroke-width:1.7}
+.sec-card h4{font-size:16.5px;margin-bottom:5px}
+.sec-card p{font-size:14px;color:var(--muted);line-height:1.55}
+
+/* ---------- Process ---------- */
+.proc{display:grid;grid-template-columns:repeat(4,1fr);gap:0;position:relative;margin-top:12px}
+.proc::before{content:"";position:absolute;top:29px;left:12%;right:12%;height:2px;background:linear-gradient(90deg,var(--teal),var(--navy-600));opacity:.28}
+.proc__step{text-align:center;padding:0 18px;position:relative}
+.proc__num{
+  width:58px;height:58px;border-radius:50%;background:#fff;border:2px solid var(--teal);
+  color:var(--navy);font-weight:800;font-size:19px;display:flex;align-items:center;justify-content:center;
+  margin:0 auto 22px;position:relative;z-index:2;box-shadow:0 0 0 7px var(--bg-soft);
+}
+.section:not(.section--soft) .proc__num{box-shadow:0 0 0 7px #fff}
+.proc__step h4{font-size:17px;margin-bottom:9px}
+.proc__step p{font-size:14.3px;color:var(--muted);line-height:1.6}
+
+/* ---------- Values / Why ---------- */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:70px;align-items:center}
+.split h2{font-size:clamp(27px,3.6vw,38px);margin:14px 0 18px}
+.split>div>p{font-size:17px;color:var(--muted);margin-bottom:14px}
+.val-list{display:flex;flex-direction:column;gap:18px;margin-top:30px}
+.val{display:flex;gap:16px;align-items:flex-start}
+.val__ic{width:40px;height:40px;border-radius:10px;background:var(--teal-soft);display:flex;align-items:center;justify-content:center;flex-shrink:0}
+.val__ic svg{width:19px;height:19px;color:var(--teal-dark);stroke-width:1.9}
+.val h4{font-size:16.5px;margin-bottom:4px}
+.val p{font-size:14.5px;color:var(--muted);line-height:1.6}
+.panel{
+  background:linear-gradient(160deg,var(--navy) 0%,var(--navy-700) 100%);
+  border-radius:18px;padding:44px 40px;color:#fff;position:relative;overflow:hidden;box-shadow:var(--shadow-lg);
+}
+.panel::after{
+  content:"";position:absolute;width:340px;height:340px;border-radius:50%;
+  background:radial-gradient(circle,rgba(27,152,166,.3),transparent 68%);top:-130px;right:-110px;
+}
+.panel>*{position:relative;z-index:2}
+.panel h3{color:#fff;font-size:23px;margin-bottom:10px}
+.panel>p{color:rgba(255,255,255,.68);font-size:15.5px;margin-bottom:28px}
+.panel__row{display:flex;gap:14px;padding:16px 0;border-top:1px solid rgba(255,255,255,.11);align-items:flex-start}
+.panel__row svg{width:19px;height:19px;color:#34D3E3;flex-shrink:0;margin-top:3px}
+.panel__row strong{display:block;font-size:15px;font-weight:600;color:#fff;margin-bottom:2px}
+.panel__row span{font-size:13.8px;color:rgba(255,255,255,.58);line-height:1.55}
+
+/* ---------- Forms ---------- */
+.form-card{
+  background:#fff;border:1px solid var(--line);border-radius:18px;
+  box-shadow:var(--shadow-md);overflow:hidden;
+}
+.form-card__head{padding:30px 36px 0}
+.form-card__body{padding:26px 36px 36px}
+.steps{display:flex;align-items:center;gap:0;margin:24px 0 4px}
+.step-dot{display:flex;align-items:center;gap:11px;flex:1;position:relative}
+.step-dot:last-child{flex:0}
+.step-dot__n{
+  width:32px;height:32px;border-radius:50%;background:var(--bg-soft);border:1.5px solid var(--line);
+  color:var(--muted);font-size:13.5px;font-weight:700;display:flex;align-items:center;justify-content:center;
+  flex-shrink:0;transition:.3s;
+}
+.step-dot__l{font-size:13.5px;font-weight:600;color:var(--muted);transition:.3s;white-space:nowrap}
+.step-dot__bar{flex:1;height:2px;background:var(--line);margin:0 14px;border-radius:2px;overflow:hidden}
+.step-dot__bar i{display:block;height:100%;width:0;background:var(--teal);transition:.4s ease}
+.step-dot.active .step-dot__n{background:var(--teal);border-color:var(--teal);color:#fff}
+.step-dot.active .step-dot__l{color:var(--navy)}
+.step-dot.done .step-dot__n{background:var(--navy);border-color:var(--navy);color:#fff}
+.step-dot.done .step-dot__bar i{width:100%}
+.fstep{display:none;animation:fade .35s ease}
+.fstep.active{display:block}
+@keyframes fade{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+.fgrid{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.fgrid--3{grid-template-columns:repeat(3,1fr)}
+.field{display:flex;flex-direction:column;gap:7px;margin-bottom:16px}
+.field--full{grid-column:1/-1}
+.field label{font-size:13.8px;font-weight:600;color:var(--ink)}
+.field label .req{color:#D94F4F;margin-left:2px}
+.field .hint{font-size:12.5px;color:var(--muted);font-weight:400}
+.field input,.field select,.field textarea{
+  width:100%;padding:12px 14px;border:1.5px solid var(--line);border-radius:9px;
+  background:#fff;font-size:15px;transition:.2s;font-family:inherit;
+}
+.field select{appearance:none;background-image:url("data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' viewBox='0 0 24 24' fill='none' stroke='%237C8AA0' stroke-width='2.2' stroke-linecap='round'%3E%3Cpath d='M6 9l6 6 6-6'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:right 13px center;padding-right:38px;cursor:pointer}
+.field textarea{resize:vertical;min-height:112px;line-height:1.6}
+.field input:focus,.field select:focus,.field textarea:focus{outline:0;border-color:var(--teal);box-shadow:0 0 0 3.5px rgba(27,152,166,.14)}
+.field input::placeholder,.field textarea::placeholder{color:#A9B4C4}
+.field.err input,.field.err select,.field.err textarea{border-color:#D94F4F;box-shadow:0 0 0 3.5px rgba(217,79,79,.1)}
+.field__err{font-size:12.5px;color:#D94F4F;display:none}
+.field.err .field__err{display:block}
+.check-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.check{
+  display:flex;align-items:flex-start;gap:11px;padding:13px 15px;border:1.5px solid var(--line);
+  border-radius:10px;cursor:pointer;transition:.2s;background:#fff;
+}
+.check:hover{border-color:#BFCBDA;background:#FCFDFE}
+.check input{width:17px;height:17px;accent-color:var(--teal);margin-top:2px;flex-shrink:0;cursor:pointer}
+.check span{font-size:14.3px;font-weight:500;color:var(--ink);line-height:1.45}
+.check.on{border-color:var(--teal);background:var(--teal-soft)}
+.consent{display:flex;align-items:flex-start;gap:11px;margin:6px 0 20px;cursor:pointer}
+.consent input{width:17px;height:17px;accent-color:var(--teal);margin-top:3px;flex-shrink:0}
+.consent span{font-size:13.4px;color:var(--muted);line-height:1.55}
+.consent a{color:var(--teal-dark);text-decoration:underline}
+.form-actions{display:flex;gap:12px;justify-content:space-between;align-items:center;margin-top:8px;flex-wrap:wrap}
+.form-actions .spacer{flex:1}
+.form-note{font-size:12.8px;color:var(--muted);margin-top:16px;display:flex;align-items:center;gap:7px}
+.form-note svg{width:14px;height:14px;color:var(--teal);flex-shrink:0}
+.form-msg{display:none;padding:16px 18px;border-radius:10px;font-size:14.5px;margin-bottom:18px;line-height:1.55}
+.form-msg.ok{display:block;background:#E8F7EF;color:#1B7A4B;border:1px solid #B7E4CC}
+.form-msg.bad{display:block;background:#FDECEC;color:#B33A3A;border:1px solid #F5C8C8}
+.summary-box{background:var(--bg-soft);border:1px solid var(--line);border-radius:10px;padding:18px 20px;margin-bottom:18px}
+.summary-box h5{font-size:13px;text-transform:uppercase;letter-spacing:.08em;color:var(--muted);margin-bottom:12px;font-weight:700}
+.summary-row{display:flex;justify-content:space-between;gap:16px;padding:7px 0;font-size:14px;border-bottom:1px dashed var(--line)}
+.summary-row:last-child{border-bottom:0}
+.summary-row dt{color:var(--muted)}
+.summary-row dd{color:var(--ink);font-weight:600;text-align:right}
+
+/* ---------- Contact ---------- */
+.contact-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:52px;align-items:start}
+.office{background:#fff;border:1px solid var(--line);border-radius:12px;padding:24px;margin-bottom:16px;transition:.25s}
+.office:hover{box-shadow:var(--shadow-sm);border-color:#CFDAE7}
+.office__tag{display:inline-flex;align-items:center;gap:7px;font-size:12px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--teal-dark);margin-bottom:12px}
+.office__tag svg{width:14px;height:14px}
+.office h4{font-size:17px;margin-bottom:9px}
+.office__row{display:flex;gap:11px;align-items:flex-start;font-size:14.5px;padding:5px 0;color:var(--body)}
+.office__row svg{width:16px;height:16px;color:var(--muted);flex-shrink:0;margin-top:4px}
+.office__row a:hover{color:var(--teal-dark)}
+
+/* ---------- Footer ---------- */
+.footer{background:var(--navy);color:rgba(255,255,255,.6);padding:64px 0 0;font-size:14.5px}
+.footer__top{display:grid;grid-template-columns:1.5fr 1fr 1fr 1fr;gap:40px;padding-bottom:44px}
+.footer .logo__name{color:#fff}
+.footer .logo__sub{color:rgba(255,255,255,.45)}
+.footer__about{margin-top:18px;line-height:1.7;max-width:330px;font-size:14.3px}
+.footer h5{color:#fff;font-size:14.5px;font-weight:700;margin-bottom:16px;letter-spacing:-.01em}
+.footer ul{list-style:none;display:flex;flex-direction:column;gap:10px}
+.footer ul a{transition:.2s;font-size:14.2px}
+.footer ul a:hover{color:#34D3E3}
+.footer__bottom{border-top:1px solid rgba(255,255,255,.1);padding:22px 0;display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;font-size:13.3px}
+.footer__bottom a:hover{color:#fff}
+
+/* ---------- Reveal ---------- */
+.rv{opacity:0;transform:translateY(22px);transition:opacity .65s cubic-bezier(.2,.7,.3,1),transform .65s cubic-bezier(.2,.7,.3,1)}
+.rv.in{opacity:1;transform:none}
+
+/* ---------- Responsive ---------- */
+@media(max-width:1024px){
+  .hero__layout{grid-template-columns:1fr;gap:44px}
+  .hero__card{max-width:520px}
+  .svc-grid{grid-template-columns:repeat(2,1fr)}
+  .sec-grid{grid-template-columns:repeat(2,1fr)}
+  .proc{grid-template-columns:repeat(2,1fr);gap:36px 0}
+  .proc::before{display:none}
+  .split{grid-template-columns:1fr;gap:44px}
+  .contact-grid{grid-template-columns:1fr;gap:36px}
+  .footer__top{grid-template-columns:1fr 1fr;gap:34px}
+  .nav{display:none}
+  .burger{display:flex}
+  .nav.open{
+    display:flex;flex-direction:column;position:absolute;top:100%;left:16px;right:16px;
+    background:#fff;border-radius:14px;padding:20px;gap:6px;box-shadow:var(--shadow-lg);border:1px solid var(--line);
+  }
+  .nav.open a{color:var(--body);padding:11px 12px;border-radius:8px;width:100%}
+  .nav.open a:hover{background:var(--bg-soft)}
+  .nav.open a::after{display:none}
+  .nav.open .btn-mobile-cta{display:inline-flex !important;color:#fff;justify-content:center;margin-top:8px}
+  .nav.open .btn-mobile-cta:hover{background:var(--teal-dark)}
+}
+@media(max-width:768px){
+  body{font-size:16px}
+  .section{padding:68px 0}
+  .wrap{padding:0 18px}
+  .hero{min-height:auto;padding:120px 0 70px}
+  .stats__grid{grid-template-columns:1fr 1fr}
+  .stat{border-bottom:1px solid rgba(255,255,255,.08)}
+  .stat:nth-child(2n){border-right:0}
+  .svc-grid,.sec-grid{grid-template-columns:1fr}
+  .fgrid,.fgrid--3,.check-grid{grid-template-columns:1fr}
+  .form-card__head{padding:24px 22px 0}
+  .form-card__body{padding:20px 22px 28px}
+  .steps{overflow-x:auto;padding-bottom:6px}
+  .step-dot__l{display:none}
+  .step-dot__bar{margin:0 8px}
+  .panel{padding:32px 26px}
+  .footer__top{grid-template-columns:1fr;gap:30px}
+  .hero__cta{flex-direction:column;align-items:stretch}
+  .hero__cta .btn{width:100%}
+  /* the burger menu carries navigation on small screens; the header CTA
+     would otherwise push the burger off the viewport */
+  #headerCta{display:none}
+  .header__right{gap:8px}
+  .lang-btn{padding:5px 9px;font-size:12.5px}
+  .nav.open{margin-top:10px}
+  .nav.open .btn-mobile-cta{margin-top:8px;width:100%}
+  .form-actions .btn{flex:1}
+}
+</style>
+</head>
+<body>
+
+<!-- ============ HEADER ============ -->
+<header class="header" id="header">
+  <div class="wrap header__inner">
+    <a href="#top" class="logo">
+      <svg class="logo__mark" viewBox="0 0 44 44" fill="none">
+        <rect width="44" height="44" rx="11" fill="url(#lg)"/>
+        <path d="M13 30V14M13 14l18 16V14" stroke="#fff" stroke-width="3.1" stroke-linecap="round" stroke-linejoin="round"/>
+        <circle cx="31" cy="14" r="3.4" fill="#34D3E3"/>
+        <defs><linearGradient id="lg" x1="0" y1="0" x2="44" y2="44"><stop stop-color="#1B98A6"/><stop offset="1" stop-color="#0B2545"/></linearGradient></defs>
+      </svg>
+      <span class="logo__text">
+        <span class="logo__name">Internexus</span>
+        <span class="logo__sub" data-i18n="logo.sub">Business Consultancy</span>
+      </span>
+    </a>
+
+    <nav class="nav" id="nav">
+      <a href="#hizmetler" data-i18n="nav.services">Hizmetler</a>
+      <a href="#sektorler" data-i18n="nav.sectors">Sektörler</a>
+      <a href="#yaklasim" data-i18n="nav.approach">Yaklaşımımız</a>
+      <a href="#hakkimizda" data-i18n="nav.about">Hakkımızda</a>
+      <a href="#iletisim" data-i18n="nav.contact">İletişim</a>
+      <a href="#basvuru" class="btn btn--primary btn-mobile-cta" style="display:none" data-i18n="nav.cta">Başvuru Yap</a>
+    </nav>
+
+    <div class="header__right">
+      <div class="langs">
+        <button class="lang-btn active" data-lang="tr">TR</button>
+        <button class="lang-btn" data-lang="en">EN</button>
+      </div>
+      <a href="#basvuru" class="btn btn--primary" id="headerCta" data-i18n="nav.cta">Başvuru Yap</a>
+      <button class="burger" id="burger" aria-label="Menu"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+</header>
+
+<!-- ============ HERO ============ -->
+<section class="hero" id="top">
+  <div class="hero__grid-bg"></div>
+  <div class="hero__glow"></div>
+  <div class="hero__glow2"></div>
+  <div class="wrap">
+    <div class="hero__layout">
+      <div>
+        <span class="hero__badge"><span class="dot"></span><span data-i18n="hero.badge">Devlet Teşvikleri · Hibe · Yatırım Danışmanlığı</span></span>
+        <h1><span data-i18n="hero.h1a">İşletmenizin büyümesini</span> <span class="accent" data-i18n="hero.h1b">devlet destekleriyle</span> <span data-i18n="hero.h1c">finanse edin.</span></h1>
+        <p class="lead" data-i18n="hero.lead">Internexus Danışmanlık; KOSGEB, TÜBİTAK, Bakanlıklar ve Kalkınma Ajansları destekleri, yatırım teşvik belgesi, Yeşil Mutabakat uyumu ve uluslararası hibe programlarında ön analizden belge kapatmaya kadar tüm süreci uçtan uca yönetir.</p>
+        <div class="hero__cta">
+          <a href="#basvuru" class="btn btn--primary btn--lg">
+            <span data-i18n="hero.cta1">Ücretsiz Ön Değerlendirme</span>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+          </a>
+          <a href="#hizmetler" class="btn btn--ghost btn--lg" data-i18n="hero.cta2">Hizmetlerimizi İnceleyin</a>
+        </div>
+        <div class="hero__trust">
+          <span class="chip"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg><span data-i18n="hero.chip1">Uçtan uca süreç yönetimi</span></span>
+          <span class="chip"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg><span data-i18n="hero.chip2">Mevzuata tam uyumlu dosyalama</span></span>
+          <span class="chip"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg><span data-i18n="hero.chip3">İzmir & Ankara ofisleri</span></span>
+        </div>
+      </div>
+
+      <div class="hero__card">
+        <h3 data-i18n="hero.card.title">Süreç nasıl işliyor?</h3>
+        <p data-i18n="hero.card.sub">İlk görüşmeden desteğin sonuçlanmasına kadar dört adım.</p>
+        <div class="mini-list">
+          <div class="mini-item">
+            <span class="mini-item__num">1</span>
+            <span class="mini-item__txt"><strong data-i18n="hero.card.s1t">Ön analiz ve fizibilite</strong><span data-i18n="hero.card.s1d">Firmanızın profiline uygun destek programlarını belirliyoruz.</span></span>
+          </div>
+          <div class="mini-item">
+            <span class="mini-item__num">2</span>
+            <span class="mini-item__txt"><strong data-i18n="hero.card.s2t">Proje ve bütçe kurgusu</strong><span data-i18n="hero.card.s2d">Proje konseptini destek kriterlerine göre yapılandırıyoruz.</span></span>
+          </div>
+          <div class="mini-item">
+            <span class="mini-item__num">3</span>
+            <span class="mini-item__txt"><strong data-i18n="hero.card.s3t">Başvuru ve resmi süreç</strong><span data-i18n="hero.card.s3d">Dosya hazırlığı, e-devlet girişleri ve kurum yazışmaları bizde.</span></span>
+          </div>
+          <div class="mini-item">
+            <span class="mini-item__num">4</span>
+            <span class="mini-item__txt"><strong data-i18n="hero.card.s4t">İzleme, raporlama, kapatma</strong><span data-i18n="hero.card.s4d">Harcama belgeleri, denetim ve belge kapatma süreçlerini yürütüyoruz.</span></span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ STATS ============ -->
+<section class="stats">
+  <div class="wrap">
+    <div class="stats__grid">
+      <div class="stat"><div class="stat__num">%20<em>–</em>50</div><div class="stat__label" data-i18n="stat.1">Yatırım maliyetinde azalma potansiyeli</div></div>
+      <div class="stat"><div class="stat__num">5</div><div class="stat__label" data-i18n="stat.2">Ana danışmanlık hizmet alanı</div></div>
+      <div class="stat"><div class="stat__num">8</div><div class="stat__label" data-i18n="stat.3">Uzmanlaştığımız sektör</div></div>
+      <div class="stat"><div class="stat__num">2</div><div class="stat__label" data-i18n="stat.4">Ofis — İzmir & Ankara</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ SERVICES ============ -->
+<section class="section" id="hizmetler">
+  <div class="wrap">
+    <div class="section-head center rv">
+      <span class="eyebrow" data-i18n="svc.eyebrow">Hizmetlerimiz</span>
+      <h2 data-i18n="svc.title">Finansmandan uyuma, uçtan uca danışmanlık</h2>
+      <p data-i18n="svc.sub">Her ölçekteki işletmeye özel çözümler üretiyor, kamu destekleri ve uluslararası fonlarla büyüme yolculuğunuzu stratejik ve finansal açıdan güçlendiriyoruz.</p>
+    </div>
+
+    <div class="svc-grid">
+      <article class="svc rv">
+        <div class="svc__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21h18M5 21V7l7-4 7 4v14M9 21v-6h6v6"/><path d="M9 11h.01M15 11h.01"/></svg></div>
+        <h3 data-i18n="svc.1.t">Devlet Teşvikleri ve Hibe Danışmanlığı</h3>
+        <p data-i18n="svc.1.d">KOSGEB, TÜBİTAK, Sanayi ve Teknoloji Bakanlığı, Tarım ve Orman Bakanlığı, Ticaret Bakanlığı ve Kalkınma Ajansları programlarında proje hazırlığından sonuçlandırmaya kadar tüm süreç.</p>
+        <ul>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg><span data-i18n="svc.1.l1">Uygun destek programlarının belirlenmesi</span></li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg><span data-i18n="svc.1.l2">Mevzuata uygun başvuru dosyası hazırlığı</span></li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg><span data-i18n="svc.1.l3">İzleme, raporlama ve denetim desteği</span></li>
+        </ul>
+        <a href="#basvuru" class="svc__link"><span data-i18n="svc.link">Ön değerlendirme talep edin</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+      </article>
+
+      <article class="svc rv">
+        <div class="svc__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2a9 9 0 019 9c0 5-4.5 8.5-9 11-4.5-2.5-9-6-9-11a9 9 0 019-9z"/><path d="M12 7v8M8.5 10.5L12 7l3.5 3.5"/></svg></div>
+        <h3 data-i18n="svc.2.t">Yeşil Mutabakat Uyum Danışmanlığı</h3>
+        <p data-i18n="svc.2.d">Avrupa Yeşil Mutabakatı sürecinde karbon ayak izi azaltımı, enerji verimliliği ve ESG uyumu için stratejik rehberlik ve raporlama.</p>
+        <ul>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg><span data-i18n="svc.2.l1">Karbon ayak izi ve mevcut durum analizi</span></li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg><span data-i18n="svc.2.l2">ISO 14064 ve ISO 50001 uyum süreci</span></li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg><span data-i18n="svc.2.l3">CSRD ve ESG sürdürülebilirlik raporlaması</span></li>
+        </ul>
+        <a href="#basvuru" class="svc__link"><span data-i18n="svc.link">Ön değerlendirme talep edin</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+      </article>
+
+      <article class="svc rv">
+        <div class="svc__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 00-2 2v16a2 2 0 002 2h12a2 2 0 002-2V8z"/><path d="M14 2v6h6"/><path d="M9 15l2 2 4-4"/></svg></div>
+        <h3 data-i18n="svc.3.t">Yatırım Teşvik Belgesi Hizmetleri</h3>
+        <p data-i18n="svc.3.d">Yeni yatırım, kapasite artırımı, modernizasyon ve ürün çeşitlendirme projelerinde belge alımı, revizyon ve kapatma süreçlerinin tamamı.</p>
+        <ul>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg><span data-i18n="svc.3.l1">Bölgesel, stratejik, genel ve Ar-Ge teşvik türleri</span></li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg><span data-i18n="svc.3.l2">Makine-teçhizat listeleri ve revizyon işlemleri</span></li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg><span data-i18n="svc.3.l3">KDV istisnası, gümrük muafiyeti, vergi indirimi</span></li>
+        </ul>
+        <a href="#basvuru" class="svc__link"><span data-i18n="svc.link">Ön değerlendirme talep edin</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+      </article>
+
+      <article class="svc rv">
+        <div class="svc__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a15 15 0 014 9 15 15 0 01-4 9 15 15 0 01-4-9 15 15 0 014-9z"/></svg></div>
+        <h3 data-i18n="svc.4.t">Uluslararası Hibe Programları</h3>
+        <p data-i18n="svc.4.d">Avrupa Birliği, Birleşmiş Milletler, Dünya Bankası ve kalkınma ajansları fonlarında proje geliştirme, konsorsiyum kurma ve İngilizce proje yazımı.</p>
+        <ul>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg><span data-i18n="svc.4.l1">Horizon Europe, COSME, Erasmus+, LIFE, Interreg</span></li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg><span data-i18n="svc.4.l2">UNDP, IFAD, GEF ve Dünya Bankası fonları</span></li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg><span data-i18n="svc.4.l3">Ortak bulma ve konsorsiyum oluşturma</span></li>
+        </ul>
+        <a href="#basvuru" class="svc__link"><span data-i18n="svc.link">Ön değerlendirme talep edin</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+      </article>
+
+      <article class="svc rv">
+        <div class="svc__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3v18h18"/><path d="M7 15l4-5 3 3 5-7"/><circle cx="19" cy="6" r="1.6" fill="currentColor" stroke="none"/></svg></div>
+        <h3 data-i18n="svc.5.t">Finansal Analiz ve Stratejik Planlama</h3>
+        <p data-i18n="svc.5.d">Mali verilerinizi bütüncül değerlendirir, kaynak yönetimini optimize eder ve uzun vadeli finansal stratejiler kurgularız.</p>
+        <ul>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg><span data-i18n="svc.5.l1">Fizibilite, nakit akışı ve ROI analizi</span></li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg><span data-i18n="svc.5.l2">Sermaye yapısının optimizasyonu</span></li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg><span data-i18n="svc.5.l3">Risk yönetimi ve performans raporlaması</span></li>
+        </ul>
+        <a href="#basvuru" class="svc__link"><span data-i18n="svc.link">Ön değerlendirme talep edin</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+      </article>
+
+      <article class="svc rv" style="background:linear-gradient(160deg,var(--navy),var(--navy-700));border-color:transparent;justify-content:center">
+        <h3 style="color:#fff;font-size:22px" data-i18n="svc.cta.t">Hangi destekten yararlanabileceğinizi bilmiyor musunuz?</h3>
+        <p style="color:rgba(255,255,255,.66);margin-bottom:24px" data-i18n="svc.cta.d">Firma profilinizi paylaşın; uzman ekibimiz size uygun teşvik ve hibe programlarını ücretsiz olarak ön değerlendirmeye alsın.</p>
+        <a href="#basvuru" class="btn btn--primary" style="align-self:flex-start">
+          <span data-i18n="svc.cta.btn">Firma profilimi oluştur</span>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+        </a>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ============ SECTORS ============ -->
+<section class="section section--soft" id="sektorler">
+  <div class="wrap">
+    <div class="section-head center rv">
+      <span class="eyebrow" data-i18n="sec.eyebrow">Sektörel Uzmanlık</span>
+      <h2 data-i18n="sec.title">Her sektörün dinamiğini ayrı analiz ediyoruz</h2>
+      <p data-i18n="sec.sub">Farklı sektörlerde yürüttüğümüz projeler sayesinde regülasyonları, üretim dinamiklerini ve finansal fırsatları derinlemesine biliyoruz.</p>
+    </div>
+    <div class="sec-grid">
+      <div class="sec-card rv"><div class="sec-card__ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="M2 20h20V10l-6 4V10l-6 4V6L2 10v10z"/></svg></div><div><h4 data-i18n="sec.1.t">İmalat ve Sanayi</h4><p data-i18n="sec.1.d">Üretim verimliliği, modernizasyon ve yatırım teşvik danışmanlığı</p></div></div>
+      <div class="sec-card rv"><div class="sec-card__ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="M13 2L4 14h7l-1 8 9-12h-7l1-8z"/></svg></div><div><h4 data-i18n="sec.2.t">Enerji</h4><p data-i18n="sec.2.d">Yenilenebilir enerji yatırımları, verimlilik projeleri ve karbon azaltımı</p></div></div>
+      <div class="sec-card rv"><div class="sec-card__ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14M5 12h14"/><rect x="3" y="3" width="18" height="18" rx="4"/></svg></div><div><h4 data-i18n="sec.3.t">Sağlık</h4><p data-i18n="sec.3.d">Medikal üretim, Ar-Ge ve biyoteknoloji odaklı teşvik planlaması</p></div></div>
+      <div class="sec-card rv"><div class="sec-card__ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22c5-4 8-8 8-12a8 8 0 10-16 0c0 4 3 8 8 12z"/><path d="M12 22V8"/></svg></div><div><h4 data-i18n="sec.4.t">Tarım ve Hayvancılık</h4><p data-i18n="sec.4.d">Tarımsal üretim, hayvancılık ve gıda işleme yatırımlarında hibe programları</p></div></div>
+      <div class="sec-card rv"><div class="sec-card__ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="M8 3l4 3 4-3 5 4-3 4v10H6V11L3 7l5-4z"/></svg></div><div><h4 data-i18n="sec.5.t">Tekstil ve Gıda</h4><p data-i18n="sec.5.d">Sürdürülebilir üretim, Yeşil Mutabakat uyumu ve marka rekabetçiliği</p></div></div>
+      <div class="sec-card rv"><div class="sec-card__ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="13" rx="2"/><path d="M8 21h8M12 17v4"/></svg></div><div><h4 data-i18n="sec.6.t">Bilişim ve Hizmet</h4><p data-i18n="sec.6.d">Dijital dönüşüm, inovasyon ve uluslararası fon başvuruları</p></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ APPROACH ============ -->
+<section class="section" id="yaklasim">
+  <div class="wrap">
+    <div class="section-head center rv">
+      <span class="eyebrow" data-i18n="proc.eyebrow">Proje Yönetimi Yaklaşımımız</span>
+      <h2 data-i18n="proc.title">Şeffaf, ölçülebilir ve denetlenebilir süreç</h2>
+      <p data-i18n="proc.sub">PMI, PRINCE2 ve Agile metodolojileriyle her adım kayıt altına alınır, performans göstergeleri belirlenir ve ilerleme düzenli olarak raporlanır.</p>
+    </div>
+    <div class="proc">
+      <div class="proc__step rv"><div class="proc__num">01</div><h4 data-i18n="proc.1.t">Durum Analizi ve Hedef Belirleme</h4><p data-i18n="proc.1.d">İhtiyaçlarınızı doğru tanımlar, mevcut durumu ve fizibiliteyi analiz ederiz.</p></div>
+      <div class="proc__step rv"><div class="proc__num">02</div><h4 data-i18n="proc.2.t">Stratejik Planlama</h4><p data-i18n="proc.2.d">Proje hedeflerinizi destek kriterleriyle uyumlu hale getiririz.</p></div>
+      <div class="proc__step rv"><div class="proc__num">03</div><h4 data-i18n="proc.3.t">Uygulama ve Süreç Yönetimi</h4><p data-i18n="proc.3.d">Başvuru, yürütme ve raporlama adımlarını uçtan uca yönetiriz.</p></div>
+      <div class="proc__step rv"><div class="proc__num">04</div><h4 data-i18n="proc.4.t">İzleme ve Raporlama</h4><p data-i18n="proc.4.d">Sonuçları ölçer, sürdürülebilirliği ve denetime hazırlığı sağlarız.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ ABOUT / VALUES ============ -->
+<section class="section section--soft" id="hakkimizda">
+  <div class="wrap">
+    <div class="split">
+      <div class="rv">
+        <span class="eyebrow" data-i18n="abt.eyebrow">Hakkımızda</span>
+        <h2 data-i18n="abt.title">Danışmanlık değil, stratejik iş ortaklığı</h2>
+        <p data-i18n="abt.p1">Internexus Danışmanlık; işletmelerin stratejik büyüme hedeflerine ulaşmalarını destekleyen, devlet teşvikleri, yatırım projeleri, uluslararası hibe programları ve sürdürülebilir kalkınma alanlarında uzmanlaşmış bir danışmanlık firmasıdır.</p>
+        <p data-i18n="abt.p2">Vizyonumuz, Türkiye'nin sürdürülebilir kalkınma hedeflerine katkı sağlayan öncü danışmanlık firmalarından biri olmak; misyonumuz ise işletmelere kamu destekleri, hibe programları ve yatırım planlaması süreçlerinde rehberlik ederek büyüme yolculuklarını güçlendirmektir.</p>
+        <div class="val-list">
+          <div class="val">
+            <div class="val__ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg></div>
+            <div><h4 data-i18n="abt.v1t">Şeffaflık ve hesap verebilirlik</h4><p data-i18n="abt.v1d">Her aşamayı kayıt altına alır, sürecin tamamını sizinle paylaşırız.</p></div>
+          </div>
+          <div class="val">
+            <div class="val__ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3.5 2"/></svg></div>
+            <div><h4 data-i18n="abt.v2t">Zamanında ve etkin iletişim</h4><p data-i18n="abt.v2d">Kurum yazışmaları, son başvuru tarihleri ve revizyon süreçleri takibimizde.</p></div>
+          </div>
+          <div class="val">
+            <div class="val__ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3v18h18"/><path d="M7 14l4-4 3 3 5-6"/></svg></div>
+            <div><h4 data-i18n="abt.v3t">Sonuç odaklı, veriye dayalı</h4><p data-i18n="abt.v3d">Kararları analitik veri ve fizibilite çalışmalarıyla destekleriz.</p></div>
+          </div>
+          <div class="val">
+            <div class="val__ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="M17 20h5v-2a4 4 0 00-3-3.87M9 20H2v-2a4 4 0 013-3.87"/><circle cx="9" cy="7" r="4"/><path d="M16 3.13a4 4 0 010 7.75"/></svg></div>
+            <div><h4 data-i18n="abt.v4t">Uzun vadeli iş birliği</h4><p data-i18n="abt.v4d">Proje bittikten sonra da yeni teşvik fırsatlarında yanınızdayız.</p></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="panel rv">
+        <h3 data-i18n="abt.panel.t">Neden Internexus?</h3>
+        <p data-i18n="abt.panel.d">Danışmanlık sürecini yalnızca bir başvuru dosyası olarak değil, ölçülebilir bir yatırım kararı olarak ele alıyoruz.</p>
+        <div class="panel__row"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg><div><strong data-i18n="abt.r1t">Mevzuata hâkim uzman kadro</strong><span data-i18n="abt.r1d">Kamu destek mekanizmalarının tümünde güncel mevzuat bilgisi.</span></div></div>
+        <div class="panel__row"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg><div><strong data-i18n="abt.r2t">Tek noktadan süreç yönetimi</strong><span data-i18n="abt.r2d">Ön analizden belge kapatmaya kadar tüm adımlar tek ekipte.</span></div></div>
+        <div class="panel__row"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg><div><strong data-i18n="abt.r3t">Ulusal ve uluslararası kapsam</strong><span data-i18n="abt.r3d">Türkiye'deki teşviklerin yanında AB, BM ve Dünya Bankası fonları.</span></div></div>
+        <div class="panel__row"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg><div><strong data-i18n="abt.r4t">Denetime hazır dokümantasyon</strong><span data-i18n="abt.r4d">Harcama belgeleri ve raporlamalar denetim standartlarına uygun.</span></div></div>
+        <a href="#basvuru" class="btn btn--primary" style="margin-top:24px;width:100%">
+          <span data-i18n="abt.panel.btn">Başvuru formunu doldurun</span>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ APPLICATION FORM ============ -->
+<section class="section" id="basvuru">
+  <div class="wrap">
+    <div class="section-head center rv">
+      <span class="eyebrow" data-i18n="app.eyebrow">Danışmanlık Başvurusu</span>
+      <h2 data-i18n="app.title">Firma profilinizi oluşturun</h2>
+      <p data-i18n="app.sub">Aşağıdaki üç adımlık formu doldurun; uzman ekibimiz firmanızın profiline uygun teşvik ve hibe programlarını ücretsiz olarak ön değerlendirmeye alıp 2 iş günü içinde sizinle iletişime geçsin.</p>
+    </div>
+
+    <div class="form-card rv" style="max-width:880px;margin:0 auto">
+      <div class="form-card__head">
+        <div class="steps" id="steps">
+          <div class="step-dot active" data-step="1"><span class="step-dot__n">1</span><span class="step-dot__l" data-i18n="app.step1">Firma Bilgileri</span><span class="step-dot__bar"><i></i></span></div>
+          <div class="step-dot" data-step="2"><span class="step-dot__n">2</span><span class="step-dot__l" data-i18n="app.step2">Firma Profili</span><span class="step-dot__bar"><i></i></span></div>
+          <div class="step-dot" data-step="3"><span class="step-dot__n">3</span><span class="step-dot__l" data-i18n="app.step3">İhtiyaç ve Proje</span></div>
+        </div>
+      </div>
+
+      <div class="form-card__body">
+        <div class="form-msg" id="appMsg"></div>
+        <form id="appForm" novalidate>
+          <input type="hidden" name="access_key" value="YOUR_WEB3FORMS_ACCESS_KEY">
+          <input type="hidden" name="subject" value="Internexus — Yeni Danışmanlık Başvurusu">
+          <input type="hidden" name="from_name" value="internexus.com.tr">
+          <input type="checkbox" name="botcheck" style="display:none" tabindex="-1" autocomplete="off">
+
+          <!-- STEP 1 -->
+          <div class="fstep active" data-step="1">
+            <div class="fgrid">
+              <div class="field field--full">
+                <label data-i18n="f.company">Firma Ünvanı <span class="req">*</span></label>
+                <input type="text" name="Firma Unvani" data-req data-i18n-ph="ph.company" placeholder="Örn. Internexus Danışmanlık A.Ş.">
+                <span class="field__err" data-i18n="err.req">Bu alan zorunludur.</span>
+              </div>
+              <div class="field">
+                <label data-i18n="f.contact">Yetkili Ad Soyad <span class="req">*</span></label>
+                <input type="text" name="Yetkili" data-req data-i18n-ph="ph.contact" placeholder="Ad Soyad">
+                <span class="field__err" data-i18n="err.req">Bu alan zorunludur.</span>
+              </div>
+              <div class="field">
+                <label data-i18n="f.role">Görev / Ünvan</label>
+                <input type="text" name="Gorev" data-i18n-ph="ph.role" placeholder="Örn. Genel Müdür, Mali İşler Müdürü">
+              </div>
+              <div class="field">
+                <label data-i18n="f.email">E-posta <span class="req">*</span></label>
+                <input type="email" name="E-posta" data-req data-type="email" placeholder="ornek@firma.com.tr">
+                <span class="field__err" data-i18n="err.email">Geçerli bir e-posta adresi girin.</span>
+              </div>
+              <div class="field">
+                <label data-i18n="f.phone">Telefon <span class="req">*</span></label>
+                <input type="tel" name="Telefon" data-req placeholder="+90 5XX XXX XX XX">
+                <span class="field__err" data-i18n="err.req">Bu alan zorunludur.</span>
+              </div>
+              <div class="field">
+                <label data-i18n="f.city">Şehir</label>
+                <input type="text" name="Sehir" data-i18n-ph="ph.city" placeholder="Örn. İzmir">
+              </div>
+              <div class="field">
+                <label data-i18n="f.web">Web Sitesi</label>
+                <input type="text" name="Web Sitesi" placeholder="www.firma.com.tr">
+              </div>
+            </div>
+            <div class="form-actions">
+              <span class="spacer"></span>
+              <button type="button" class="btn btn--primary" data-next="2">
+                <span data-i18n="f.next">Devam Et</span>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+              </button>
+            </div>
+          </div>
+
+          <!-- STEP 2 -->
+          <div class="fstep" data-step="2">
+            <div class="fgrid">
+              <div class="field">
+                <label data-i18n="f.sector">Faaliyet Sektörü <span class="req">*</span></label>
+                <select name="Sektor" data-req>
+                  <option value="" data-i18n="opt.select">Seçiniz</option>
+                  <option data-i18n="opt.s1">İmalat ve Sanayi</option>
+                  <option data-i18n="opt.s2">Enerji</option>
+                  <option data-i18n="opt.s3">Sağlık ve Medikal</option>
+                  <option data-i18n="opt.s4">Tarım ve Hayvancılık</option>
+                  <option data-i18n="opt.s5">Tekstil</option>
+                  <option data-i18n="opt.s6">Gıda</option>
+                  <option data-i18n="opt.s7">Bilişim ve Yazılım</option>
+                  <option data-i18n="opt.s8">Hizmet ve Ticaret</option>
+                  <option data-i18n="opt.s9">İnşaat ve Yapı</option>
+                  <option data-i18n="opt.s10">Lojistik ve Ulaştırma</option>
+                  <option data-i18n="opt.other">Diğer</option>
+                </select>
+                <span class="field__err" data-i18n="err.req">Bu alan zorunludur.</span>
+              </div>
+              <div class="field">
+                <label data-i18n="f.founded">Kuruluş Yılı</label>
+                <input type="number" name="Kurulus Yili" min="1900" max="2030" placeholder="2015">
+              </div>
+              <div class="field">
+                <label data-i18n="f.employees">Çalışan Sayısı <span class="req">*</span></label>
+                <select name="Calisan Sayisi" data-req>
+                  <option value="" data-i18n="opt.select">Seçiniz</option>
+                  <option data-i18n="opt.e1">1 – 9 (Mikro)</option>
+                  <option data-i18n="opt.e2">10 – 49 (Küçük)</option>
+                  <option data-i18n="opt.e3">50 – 249 (Orta)</option>
+                  <option data-i18n="opt.e4">250 ve üzeri (Büyük)</option>
+                </select>
+                <span class="field__err" data-i18n="err.req">Bu alan zorunludur.</span>
+              </div>
+              <div class="field">
+                <label data-i18n="f.revenue">Yıllık Ciro (Son Mali Yıl) <span class="req">*</span></label>
+                <select name="Yillik Ciro" data-req>
+                  <option value="" data-i18n="opt.select">Seçiniz</option>
+                  <option data-i18n="opt.r1">5 Milyon TL altı</option>
+                  <option data-i18n="opt.r2">5 – 30 Milyon TL</option>
+                  <option data-i18n="opt.r3">30 – 100 Milyon TL</option>
+                  <option data-i18n="opt.r4">100 – 500 Milyon TL</option>
+                  <option data-i18n="opt.r5">500 Milyon TL üzeri</option>
+                  <option data-i18n="opt.r6">Paylaşmak istemiyorum</option>
+                </select>
+                <span class="field__err" data-i18n="err.req">Bu alan zorunludur.</span>
+              </div>
+              <div class="field">
+                <label data-i18n="f.export">İhracat Durumu</label>
+                <select name="Ihracat Durumu">
+                  <option value="" data-i18n="opt.select">Seçiniz</option>
+                  <option data-i18n="opt.x1">Düzenli ihracat yapıyoruz</option>
+                  <option data-i18n="opt.x2">Dönemsel olarak ihracat yapıyoruz</option>
+                  <option data-i18n="opt.x3">İhracat yapmıyoruz, planlıyoruz</option>
+                  <option data-i18n="opt.x4">İhracat yapmıyoruz</option>
+                </select>
+              </div>
+              <div class="field">
+                <label data-i18n="f.prev">Daha Önce Teşvik / Hibe Aldınız mı?</label>
+                <select name="Onceki Tesvik">
+                  <option value="" data-i18n="opt.select">Seçiniz</option>
+                  <option data-i18n="opt.p1">Evet, birden fazla destekten yararlandık</option>
+                  <option data-i18n="opt.p2">Evet, bir kez yararlandık</option>
+                  <option data-i18n="opt.p3">Başvurduk ancak sonuçlanmadı</option>
+                  <option data-i18n="opt.p4">Hayır, ilk kez başvuracağız</option>
+                </select>
+              </div>
+              <div class="field field--full">
+                <label data-i18n="f.rd">Ar-Ge / İnovasyon Kapasitesi</label>
+                <select name="Ar-Ge Kapasitesi">
+                  <option value="" data-i18n="opt.select">Seçiniz</option>
+                  <option data-i18n="opt.d1">Ar-Ge merkezi belgemiz var</option>
+                  <option data-i18n="opt.d2">Ar-Ge birimimiz / ekibimiz var</option>
+                  <option data-i18n="opt.d3">Proje bazlı Ar-Ge çalışması yapıyoruz</option>
+                  <option data-i18n="opt.d4">Henüz Ar-Ge faaliyetimiz yok</option>
+                </select>
+              </div>
+            </div>
+            <div class="form-actions">
+              <button type="button" class="btn btn--outline" data-prev="1">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5M11 18l-6-6 6-6"/></svg>
+                <span data-i18n="f.back">Geri</span>
+              </button>
+              <span class="spacer"></span>
+              <button type="button" class="btn btn--primary" data-next="3">
+                <span data-i18n="f.next">Devam Et</span>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+              </button>
+            </div>
+          </div>
+
+          <!-- STEP 3 -->
+          <div class="fstep" data-step="3">
+            <div class="field field--full">
+              <label data-i18n="f.services">Hizmet Almak İstediğiniz Alanlar <span class="req">*</span> <span class="hint" data-i18n="f.services.hint">(birden fazla seçebilirsiniz)</span></label>
+              <div class="check-grid" id="svcChecks">
+                <label class="check"><input type="checkbox" name="Hizmet Alanlari" value="Devlet Teşvikleri ve Hibe Danışmanlığı"><span data-i18n="chk.1">Devlet Teşvikleri ve Hibe Danışmanlığı</span></label>
+                <label class="check"><input type="checkbox" name="Hizmet Alanlari" value="Yeşil Mutabakat Uyum Danışmanlığı"><span data-i18n="chk.2">Yeşil Mutabakat Uyum Danışmanlığı</span></label>
+                <label class="check"><input type="checkbox" name="Hizmet Alanlari" value="Yatırım Teşvik Belgesi"><span data-i18n="chk.3">Yatırım Teşvik Belgesi Hizmetleri</span></label>
+                <label class="check"><input type="checkbox" name="Hizmet Alanlari" value="Uluslararası Hibe Programları"><span data-i18n="chk.4">Uluslararası Hibe Programları</span></label>
+                <label class="check"><input type="checkbox" name="Hizmet Alanlari" value="Finansal Analiz ve Stratejik Planlama"><span data-i18n="chk.5">Finansal Analiz ve Stratejik Planlama</span></label>
+                <label class="check"><input type="checkbox" name="Hizmet Alanlari" value="Henüz emin değilim"><span data-i18n="chk.6">Henüz emin değilim, yönlendirme istiyorum</span></label>
+              </div>
+              <span class="field__err" data-i18n="err.check" style="margin-top:6px">Lütfen en az bir alan seçin.</span>
+            </div>
+
+            <div class="fgrid">
+              <div class="field">
+                <label data-i18n="f.invest">Planlanan Yatırım Tutarı</label>
+                <select name="Yatirim Tutari">
+                  <option value="" data-i18n="opt.select">Seçiniz</option>
+                  <option data-i18n="opt.i1">1 Milyon TL altı</option>
+                  <option data-i18n="opt.i2">1 – 10 Milyon TL</option>
+                  <option data-i18n="opt.i3">10 – 50 Milyon TL</option>
+                  <option data-i18n="opt.i4">50 – 250 Milyon TL</option>
+                  <option data-i18n="opt.i5">250 Milyon TL üzeri</option>
+                  <option data-i18n="opt.i6">Henüz belirlenmedi</option>
+                </select>
+              </div>
+              <div class="field">
+                <label data-i18n="f.timing">Proje Başlangıç Zamanı</label>
+                <select name="Proje Zamani">
+                  <option value="" data-i18n="opt.select">Seçiniz</option>
+                  <option data-i18n="opt.t1">Acil (1 ay içinde)</option>
+                  <option data-i18n="opt.t2">1 – 3 ay içinde</option>
+                  <option data-i18n="opt.t3">3 – 6 ay içinde</option>
+                  <option data-i18n="opt.t4">6 ay ve sonrası</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="field field--full">
+              <label data-i18n="f.project">Proje / İhtiyaç Açıklaması <span class="req">*</span></label>
+              <textarea name="Proje Aciklamasi" data-req data-i18n-ph="ph.project" placeholder="Yatırım konunuzu, mevcut durumunuzu ve danışmanlıktan beklentinizi kısaca aktarın. Örn: mevcut üretim hattımızı modernize etmek ve kapasite artırımı yapmak istiyoruz..."></textarea>
+              <span class="field__err" data-i18n="err.req">Bu alan zorunludur.</span>
+            </div>
+
+            <div class="summary-box" id="appSummary" style="display:none">
+              <h5 data-i18n="f.summary">Firma Profili Özeti</h5>
+              <dl id="summaryList"></dl>
+            </div>
+
+            <label class="consent">
+              <input type="checkbox" id="appConsent">
+              <span data-i18n="f.kvkk">Kişisel verilerimin, danışmanlık talebimin değerlendirilmesi amacıyla Aydınlatma Metni kapsamında işlenmesini kabul ediyorum. <span class="req">*</span></span>
+            </label>
+            <span class="field__err" id="consentErr" data-i18n="err.kvkk">Devam etmek için onay vermelisiniz.</span>
+
+            <div class="form-actions">
+              <button type="button" class="btn btn--outline" data-prev="2">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5M11 18l-6-6 6-6"/></svg>
+                <span data-i18n="f.back">Geri</span>
+              </button>
+              <span class="spacer"></span>
+              <button type="submit" class="btn btn--navy btn--lg" id="appSubmit">
+                <span data-i18n="f.submit">Başvuruyu Gönder</span>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 2L11 13M22 2l-7 20-4-9-9-4 20-7z"/></svg>
+              </button>
+            </div>
+            <p class="form-note">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0110 0v4"/></svg>
+              <span data-i18n="f.note">Paylaştığınız tüm bilgiler gizlilik esasına göre saklanır ve yalnızca ön değerlendirme amacıyla kullanılır.</span>
+            </p>
+          </div>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ CONTACT ============ -->
+<section class="section section--soft" id="iletisim">
+  <div class="wrap">
+    <div class="section-head rv">
+      <span class="eyebrow" data-i18n="ct.eyebrow">İletişim</span>
+      <h2 data-i18n="ct.title">Bize ulaşın</h2>
+      <p data-i18n="ct.sub">Sorularınız için bize yazın ya da doğrudan ofislerimizi arayın. Mesajlarınıza en geç 1 iş günü içinde dönüş yapıyoruz.</p>
+    </div>
+
+    <div class="contact-grid">
+      <div class="rv">
+        <div class="office">
+          <span class="office__tag"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 01-2.2 2 19.8 19.8 0 01-8.6-3.1 19.5 19.5 0 01-6-6A19.8 19.8 0 012.1 4.2 2 2 0 014.1 2h3a2 2 0 012 1.7c.1 1 .4 1.9.7 2.8a2 2 0 01-.5 2.1L8.1 9.9a16 16 0 006 6l1.3-1.2a2 2 0 012.1-.5c.9.3 1.8.6 2.8.7a2 2 0 011.7 2z"/></svg><span data-i18n="ct.general">Genel İletişim</span></span>
+          <div class="office__row"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 01-2.2 2 19.8 19.8 0 01-8.6-3.1 19.5 19.5 0 01-6-6A19.8 19.8 0 012.1 4.2 2 2 0 014.1 2h3a2 2 0 012 1.7c.1 1 .4 1.9.7 2.8a2 2 0 01-.5 2.1L8.1 9.9a16 16 0 006 6l1.3-1.2a2 2 0 012.1-.5c.9.3 1.8.6 2.8.7a2 2 0 011.7 2z"/></svg><a href="tel:+905337329494">+90 533 732 94 94</a></div>
+          <div class="office__row"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="M2 7l10 6 10-6"/></svg><a href="mailto:info@internexus.com.tr">info@internexus.com.tr</a></div>
+        </div>
+
+        <div class="office">
+          <span class="office__tag"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-6.2 8-12a8 8 0 10-16 0c0 5.8 8 12 8 12z"/><circle cx="12" cy="10" r="3"/></svg><span data-i18n="ct.izmir">İzmir Ofis</span></span>
+          <div class="office__row"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-6.2 8-12a8 8 0 10-16 0c0 5.8 8 12 8 12z"/><circle cx="12" cy="10" r="3"/></svg><span>Mansuroğlu Mah. 286/1 Sokak, Ontan Plaza 1/121, Bayraklı / İzmir</span></div>
+          <div class="office__row"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 01-2.2 2 19.8 19.8 0 01-8.6-3.1 19.5 19.5 0 01-6-6A19.8 19.8 0 012.1 4.2 2 2 0 014.1 2h3a2 2 0 012 1.7c.1 1 .4 1.9.7 2.8a2 2 0 01-.5 2.1L8.1 9.9a16 16 0 006 6l1.3-1.2a2 2 0 012.1-.5c.9.3 1.8.6 2.8.7a2 2 0 011.7 2z"/></svg><a href="tel:+902329999611">+90 232 999 96 11</a></div>
+        </div>
+
+        <div class="office">
+          <span class="office__tag"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-6.2 8-12a8 8 0 10-16 0c0 5.8 8 12 8 12z"/><circle cx="12" cy="10" r="3"/></svg><span data-i18n="ct.ankara">Ankara Ofis</span></span>
+          <div class="office__row"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-6.2 8-12a8 8 0 10-16 0c0 5.8 8 12 8 12z"/><circle cx="12" cy="10" r="3"/></svg><span>Mahatma Gandi Cad. No: 94/1, Çankaya / Ankara</span></div>
+          <div class="office__row"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 01-2.2 2 19.8 19.8 0 01-8.6-3.1 19.5 19.5 0 01-6-6A19.8 19.8 0 012.1 4.2 2 2 0 014.1 2h3a2 2 0 012 1.7c.1 1 .4 1.9.7 2.8a2 2 0 01-.5 2.1L8.1 9.9a16 16 0 006 6l1.3-1.2a2 2 0 012.1-.5c.9.3 1.8.6 2.8.7a2 2 0 011.7 2z"/></svg><a href="tel:+903124286567">+90 312 428 65 67</a></div>
+        </div>
+      </div>
+
+      <div class="form-card rv">
+        <div class="form-card__body" style="padding-top:32px">
+          <h3 style="font-size:21px;margin-bottom:6px" data-i18n="ct.form.t">Mesaj gönderin</h3>
+          <p style="font-size:14.8px;color:var(--muted);margin-bottom:24px" data-i18n="ct.form.d">Kısa sorularınız ve iş birliği talepleriniz için bu formu kullanabilirsiniz.</p>
+          <div class="form-msg" id="ctMsg"></div>
+          <form id="ctForm" novalidate>
+            <input type="hidden" name="access_key" value="YOUR_WEB3FORMS_ACCESS_KEY">
+            <input type="hidden" name="subject" value="Internexus — Web Sitesi İletişim Formu">
+            <input type="hidden" name="from_name" value="internexus.com.tr">
+            <input type="checkbox" name="botcheck" style="display:none" tabindex="-1" autocomplete="off">
+            <div class="fgrid">
+              <div class="field">
+                <label data-i18n="f.name">Ad Soyad <span class="req">*</span></label>
+                <input type="text" name="Ad Soyad" data-req data-i18n-ph="ph.contact" placeholder="Ad Soyad">
+                <span class="field__err" data-i18n="err.req">Bu alan zorunludur.</span>
+              </div>
+              <div class="field">
+                <label data-i18n="f.company2">Firma</label>
+                <input type="text" name="Firma" data-i18n-ph="ph.company2" placeholder="Firma adı">
+              </div>
+              <div class="field">
+                <label data-i18n="f.email">E-posta <span class="req">*</span></label>
+                <input type="email" name="E-posta" data-req data-type="email" placeholder="ornek@firma.com.tr">
+                <span class="field__err" data-i18n="err.email">Geçerli bir e-posta adresi girin.</span>
+              </div>
+              <div class="field">
+                <label data-i18n="f.phone2">Telefon</label>
+                <input type="tel" name="Telefon" placeholder="+90 5XX XXX XX XX">
+              </div>
+              <div class="field field--full">
+                <label data-i18n="f.topic">Konu</label>
+                <select name="Konu">
+                  <option value="" data-i18n="opt.select">Seçiniz</option>
+                  <option data-i18n="chk.1">Devlet Teşvikleri ve Hibe Danışmanlığı</option>
+                  <option data-i18n="chk.2">Yeşil Mutabakat Uyum Danışmanlığı</option>
+                  <option data-i18n="chk.3">Yatırım Teşvik Belgesi Hizmetleri</option>
+                  <option data-i18n="chk.4">Uluslararası Hibe Programları</option>
+                  <option data-i18n="chk.5">Finansal Analiz ve Stratejik Planlama</option>
+                  <option data-i18n="opt.coop">İş birliği / Kariyer</option>
+                  <option data-i18n="opt.other">Diğer</option>
+                </select>
+              </div>
+              <div class="field field--full">
+                <label data-i18n="f.message">Mesajınız <span class="req">*</span></label>
+                <textarea name="Mesaj" data-req data-i18n-ph="ph.message" placeholder="Nasıl yardımcı olabiliriz?"></textarea>
+                <span class="field__err" data-i18n="err.req">Bu alan zorunludur.</span>
+              </div>
+            </div>
+            <label class="consent">
+              <input type="checkbox" id="ctConsent">
+              <span data-i18n="f.kvkk2">Kişisel verilerimin, talebimin yanıtlanması amacıyla işlenmesini kabul ediyorum. <span class="req">*</span></span>
+            </label>
+            <span class="field__err" id="ctConsentErr" data-i18n="err.kvkk">Devam etmek için onay vermelisiniz.</span>
+            <button type="submit" class="btn btn--primary btn--lg" style="width:100%;margin-top:6px" id="ctSubmit">
+              <span data-i18n="f.send">Mesajı Gönder</span>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 2L11 13M22 2l-7 20-4-9-9-4 20-7z"/></svg>
+            </button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FOOTER ============ -->
+<footer class="footer">
+  <div class="wrap">
+    <div class="footer__top">
+      <div>
+        <a href="#top" class="logo">
+          <svg class="logo__mark" viewBox="0 0 44 44" fill="none">
+            <rect width="44" height="44" rx="11" fill="url(#lg2)"/>
+            <path d="M13 30V14M13 14l18 16V14" stroke="#fff" stroke-width="3.1" stroke-linecap="round" stroke-linejoin="round"/>
+            <circle cx="31" cy="14" r="3.4" fill="#34D3E3"/>
+            <defs><linearGradient id="lg2" x1="0" y1="0" x2="44" y2="44"><stop stop-color="#1B98A6"/><stop offset="1" stop-color="#0B2545"/></linearGradient></defs>
+          </svg>
+          <span class="logo__text"><span class="logo__name">Internexus</span><span class="logo__sub" data-i18n="logo.sub">Business Consultancy</span></span>
+        </a>
+        <p class="footer__about" data-i18n="ft.about">Devlet teşvikleri, hibe programları, yatırım projeleri ve sürdürülebilir kalkınma alanlarında uzmanlaşmış kurumsal danışmanlık firması.</p>
+      </div>
+      <div>
+        <h5 data-i18n="ft.services">Hizmetler</h5>
+        <ul>
+          <li><a href="#hizmetler" data-i18n="chk.1">Devlet Teşvikleri ve Hibe Danışmanlığı</a></li>
+          <li><a href="#hizmetler" data-i18n="chk.2">Yeşil Mutabakat Uyum Danışmanlığı</a></li>
+          <li><a href="#hizmetler" data-i18n="chk.3">Yatırım Teşvik Belgesi Hizmetleri</a></li>
+          <li><a href="#hizmetler" data-i18n="chk.4">Uluslararası Hibe Programları</a></li>
+          <li><a href="#hizmetler" data-i18n="chk.5">Finansal Analiz ve Stratejik Planlama</a></li>
+        </ul>
+      </div>
+      <div>
+        <h5 data-i18n="ft.corp">Kurumsal</h5>
+        <ul>
+          <li><a href="#hakkimizda" data-i18n="nav.about">Hakkımızda</a></li>
+          <li><a href="#yaklasim" data-i18n="nav.approach">Yaklaşımımız</a></li>
+          <li><a href="#sektorler" data-i18n="nav.sectors">Sektörler</a></li>
+          <li><a href="#basvuru" data-i18n="ft.apply">Danışmanlık Başvurusu</a></li>
+          <li><a href="#iletisim" data-i18n="nav.contact">İletişim</a></li>
+        </ul>
+      </div>
+      <div>
+        <h5 data-i18n="ft.contact">İletişim</h5>
+        <ul>
+          <li><a href="tel:+905337329494">+90 533 732 94 94</a></li>
+          <li><a href="mailto:info@internexus.com.tr">info@internexus.com.tr</a></li>
+          <li style="margin-top:6px;line-height:1.6">Ontan Plaza, Bayraklı / İzmir</li>
+          <li style="line-height:1.6">Mahatma Gandi Cad. Çankaya / Ankara</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer__bottom">
+      <span data-i18n="ft.copy">© 2026 Internexus Danışmanlık. Tüm hakları saklıdır.</span>
+      <span><a href="#" data-i18n="ft.kvkk">KVKK Aydınlatma Metni</a> · <a href="#" data-i18n="ft.privacy">Gizlilik Politikası</a></span>
+    </div>
+  </div>
+</footer>
+
+<script>
+/* =========================================================
+   1) i18n — Turkish is authored in the HTML; English lives here.
+   ========================================================= */
+const EN = {
+  "meta.title":"Internexus Consultancy — Government Incentives, Grants & Investment Advisory",
+  "meta.desc":"Internexus Consultancy delivers end-to-end corporate advisory in government incentives, grant programmes, investment incentive certificates, EU Green Deal compliance and international funds.",
+  "logo.sub":"Business Consultancy",
+  "nav.services":"Services","nav.sectors":"Sectors","nav.approach":"Our Approach","nav.about":"About Us","nav.contact":"Contact","nav.cta":"Apply Now",
+
+  "hero.badge":"Government Incentives · Grants · Investment Advisory",
+  "hero.h1a":"Finance your company's growth","hero.h1b":"with public support","hero.h1c":"programmes.",
+  "hero.lead":"Internexus Consultancy manages the entire journey — from initial feasibility to certificate closure — across KOSGEB, TÜBİTAK, ministry and development agency incentives, investment incentive certificates, EU Green Deal compliance and international grant programmes.",
+  "hero.cta1":"Free Pre-Assessment","hero.cta2":"Explore Our Services",
+  "hero.chip1":"End-to-end process management","hero.chip2":"Fully compliant documentation","hero.chip3":"İzmir & Ankara offices",
+  "hero.card.title":"How does the process work?","hero.card.sub":"Four steps from first meeting to final disbursement.",
+  "hero.card.s1t":"Pre-analysis and feasibility","hero.card.s1d":"We identify the support programmes that fit your company profile.",
+  "hero.card.s2t":"Project and budget design","hero.card.s2d":"We structure the project concept around the programme's eligibility criteria.",
+  "hero.card.s3t":"Application and official process","hero.card.s3d":"File preparation, e-government submissions and agency correspondence are on us.",
+  "hero.card.s4t":"Monitoring, reporting, closure","hero.card.s4d":"We handle expenditure documents, audits and certificate closure.",
+
+  "stat.1":"Potential reduction in investment cost","stat.2":"Core advisory service lines","stat.3":"Sectors of deep expertise","stat.4":"Offices — İzmir & Ankara",
+
+  "svc.eyebrow":"Our Services","svc.title":"End-to-end advisory, from funding to compliance",
+  "svc.sub":"We build tailored solutions for companies of every size, strengthening your growth journey strategically and financially through public support and international funds.",
+  "svc.link":"Request a pre-assessment",
+  "svc.1.t":"Government Incentives & Grant Advisory",
+  "svc.1.d":"Full-cycle management of KOSGEB, TÜBİTAK, Ministry of Industry and Technology, Ministry of Agriculture and Forestry, Ministry of Trade and Development Agency programmes — from project design to final settlement.",
+  "svc.1.l1":"Identifying eligible support programmes","svc.1.l2":"Regulation-compliant application files","svc.1.l3":"Monitoring, reporting and audit support",
+  "svc.2.t":"EU Green Deal Compliance Advisory",
+  "svc.2.d":"Strategic guidance and reporting for carbon footprint reduction, energy efficiency and ESG alignment throughout the European Green Deal transition.",
+  "svc.2.l1":"Carbon footprint and baseline assessment","svc.2.l2":"ISO 14064 and ISO 50001 compliance","svc.2.l3":"CSRD and ESG sustainability reporting",
+  "svc.3.t":"Investment Incentive Certificate Services",
+  "svc.3.d":"Complete handling of certificate acquisition, revision and closure for new investments, capacity expansion, modernisation and product diversification projects.",
+  "svc.3.l1":"Regional, strategic, general and R&D incentive schemes","svc.3.l2":"Machinery-equipment lists and revisions","svc.3.l3":"VAT exemption, customs relief, tax reduction",
+  "svc.4.t":"International Grant Programmes",
+  "svc.4.d":"Project development, consortium building and English-language proposal writing across European Union, United Nations, World Bank and development agency funds.",
+  "svc.4.l1":"Horizon Europe, COSME, Erasmus+, LIFE, Interreg","svc.4.l2":"UNDP, IFAD, GEF and World Bank funds","svc.4.l3":"Partner search and consortium formation",
+  "svc.5.t":"Financial Analysis & Strategic Planning",
+  "svc.5.d":"We assess your financial data holistically, optimise resource management and build long-term financial strategies.",
+  "svc.5.l1":"Feasibility, cash flow and ROI analysis","svc.5.l2":"Capital structure optimisation","svc.5.l3":"Risk management and performance reporting",
+  "svc.cta.t":"Not sure which support programme fits your company?",
+  "svc.cta.d":"Share your company profile and our specialists will run a free pre-assessment of the incentive and grant programmes available to you.",
+  "svc.cta.btn":"Build my company profile",
+
+  "sec.eyebrow":"Sector Expertise","sec.title":"We analyse the dynamics of each sector separately",
+  "sec.sub":"Projects delivered across many industries give us deep familiarity with their regulations, production dynamics and financial opportunities.",
+  "sec.1.t":"Manufacturing & Industry","sec.1.d":"Production efficiency, modernisation and investment incentive advisory",
+  "sec.2.t":"Energy","sec.2.d":"Renewable energy investments, efficiency projects and carbon reduction",
+  "sec.3.t":"Healthcare","sec.3.d":"Medical manufacturing, R&D and biotechnology-focused incentive planning",
+  "sec.4.t":"Agriculture & Livestock","sec.4.d":"Grant programmes for agricultural production, livestock and food processing",
+  "sec.5.t":"Textile & Food","sec.5.d":"Sustainable production, Green Deal compliance and brand competitiveness",
+  "sec.6.t":"IT & Services","sec.6.d":"Digital transformation, innovation and international fund applications",
+
+  "proc.eyebrow":"Our Project Management Approach","proc.title":"A transparent, measurable and auditable process",
+  "proc.sub":"With PMI, PRINCE2 and Agile methodologies every step is documented, performance indicators are defined and progress is reported on a regular cycle.",
+  "proc.1.t":"Assessment & Goal Setting","proc.1.d":"We define your needs precisely and analyse the current state and feasibility.",
+  "proc.2.t":"Strategic Planning","proc.2.d":"We align your project objectives with the programme's eligibility criteria.",
+  "proc.3.t":"Execution & Process Management","proc.3.d":"We manage application, implementation and reporting from end to end.",
+  "proc.4.t":"Monitoring & Reporting","proc.4.d":"We measure outcomes and ensure sustainability and audit readiness.",
+
+  "abt.eyebrow":"About Us","abt.title":"Not just advisory — a strategic partnership",
+  "abt.p1":"Internexus Consultancy is an advisory firm specialised in government incentives, investment projects, international grant programmes and sustainable development, supporting businesses in reaching their strategic growth objectives.",
+  "abt.p2":"Our vision is to be among the leading consultancies contributing to Türkiye's sustainable development goals; our mission is to strengthen companies' growth journeys by guiding them through public support, grant programmes and investment planning.",
+  "abt.v1t":"Transparency and accountability","abt.v1d":"Every stage is documented and the full process is shared with you.",
+  "abt.v2t":"Timely and effective communication","abt.v2d":"Agency correspondence, deadlines and revision cycles are tracked by us.",
+  "abt.v3t":"Result-driven and data-based","abt.v3d":"Decisions are backed by analytical data and feasibility studies.",
+  "abt.v4t":"Long-term collaboration","abt.v4d":"We stay beside you for new incentive opportunities long after the project ends.",
+  "abt.panel.t":"Why Internexus?","abt.panel.d":"We treat the advisory process not as a single application file, but as a measurable investment decision.",
+  "abt.r1t":"Specialists fluent in regulation","abt.r1d":"Current regulatory knowledge across all public support mechanisms.",
+  "abt.r2t":"Single-point process management","abt.r2d":"From pre-analysis to certificate closure, all steps within one team.",
+  "abt.r3t":"National and international scope","abt.r3d":"Turkish incentives alongside EU, UN and World Bank funds.",
+  "abt.r4t":"Audit-ready documentation","abt.r4d":"Expenditure records and reports meet audit standards.",
+  "abt.panel.btn":"Complete the application form",
+
+  "app.eyebrow":"Consultancy Application","app.title":"Build your company profile",
+  "app.sub":"Complete the three-step form below and our specialists will run a free pre-assessment of the incentive and grant programmes matching your profile, then contact you within 2 business days.",
+  "app.step1":"Company Details","app.step2":"Company Profile","app.step3":"Needs & Project",
+
+  "f.company":"Company Legal Name","f.contact":"Contact Person","f.role":"Role / Title","f.email":"Email","f.phone":"Phone","f.city":"City","f.web":"Website",
+  "f.sector":"Industry","f.founded":"Year Founded","f.employees":"Number of Employees","f.revenue":"Annual Turnover (Last Fiscal Year)",
+  "f.export":"Export Status","f.prev":"Have you received incentives / grants before?","f.rd":"R&D / Innovation Capacity",
+  "f.services":"Services You Are Interested In","f.services.hint":"(you may select more than one)",
+  "f.invest":"Planned Investment Amount","f.timing":"Project Start Timeline","f.project":"Project / Requirement Description",
+  "f.summary":"Company Profile Summary",
+  "f.kvkk":"I consent to the processing of my personal data for the evaluation of my advisory request, under the Privacy Notice.",
+  "f.kvkk2":"I consent to the processing of my personal data in order to respond to my enquiry.",
+  "f.next":"Continue","f.back":"Back","f.submit":"Submit Application","f.send":"Send Message",
+  "f.note":"All information you share is stored confidentially and used solely for pre-assessment purposes.",
+  "f.name":"Full Name","f.company2":"Company","f.phone2":"Phone","f.topic":"Subject","f.message":"Your Message",
+
+  "ph.company":"e.g. Internexus Consultancy Inc.","ph.contact":"Full name","ph.role":"e.g. General Manager, CFO",
+  "ph.city":"e.g. İzmir","ph.company2":"Company name","ph.message":"How can we help?",
+  "ph.project":"Briefly describe your investment topic, current situation and what you expect from the advisory. E.g. we want to modernise our production line and expand capacity...",
+
+  "opt.select":"Select","opt.other":"Other","opt.coop":"Partnership / Careers",
+  "opt.s1":"Manufacturing & Industry","opt.s2":"Energy","opt.s3":"Healthcare & Medical","opt.s4":"Agriculture & Livestock",
+  "opt.s5":"Textile","opt.s6":"Food","opt.s7":"IT & Software","opt.s8":"Services & Trade","opt.s9":"Construction","opt.s10":"Logistics & Transport",
+  "opt.e1":"1 – 9 (Micro)","opt.e2":"10 – 49 (Small)","opt.e3":"50 – 249 (Medium)","opt.e4":"250+ (Large)",
+  "opt.r1":"Under 5 Million TRY","opt.r2":"5 – 30 Million TRY","opt.r3":"30 – 100 Million TRY","opt.r4":"100 – 500 Million TRY","opt.r5":"Over 500 Million TRY","opt.r6":"Prefer not to say",
+  "opt.x1":"We export regularly","opt.x2":"We export occasionally","opt.x3":"Not yet, but we plan to","opt.x4":"We do not export",
+  "opt.p1":"Yes, we have used multiple programmes","opt.p2":"Yes, once","opt.p3":"We applied but were not successful","opt.p4":"No, this will be our first application",
+  "opt.d1":"We hold an R&D centre certificate","opt.d2":"We have an in-house R&D team","opt.d3":"We run project-based R&D","opt.d4":"No R&D activity yet",
+  "opt.i1":"Under 1 Million TRY","opt.i2":"1 – 10 Million TRY","opt.i3":"10 – 50 Million TRY","opt.i4":"50 – 250 Million TRY","opt.i5":"Over 250 Million TRY","opt.i6":"Not yet determined",
+  "opt.t1":"Urgent (within 1 month)","opt.t2":"Within 1 – 3 months","opt.t3":"Within 3 – 6 months","opt.t4":"6 months or later",
+
+  "chk.1":"Government Incentives & Grant Advisory","chk.2":"EU Green Deal Compliance Advisory","chk.3":"Investment Incentive Certificate Services",
+  "chk.4":"International Grant Programmes","chk.5":"Financial Analysis & Strategic Planning","chk.6":"Not sure yet — I would like guidance",
+
+  "err.req":"This field is required.","err.email":"Please enter a valid email address.",
+  "err.check":"Please select at least one area.","err.kvkk":"You must give consent to continue.",
+
+  "ct.eyebrow":"Contact","ct.title":"Get in touch",
+  "ct.sub":"Write to us with your questions or call our offices directly. We respond to messages within 1 business day.",
+  "ct.general":"General Contact","ct.izmir":"İzmir Office","ct.ankara":"Ankara Office",
+  "ct.form.t":"Send a message","ct.form.d":"Use this form for quick questions and partnership enquiries.",
+
+  "ft.about":"A corporate advisory firm specialised in government incentives, grant programmes, investment projects and sustainable development.",
+  "ft.services":"Services","ft.corp":"Company","ft.contact":"Contact","ft.apply":"Consultancy Application",
+  "ft.copy":"© 2026 Internexus Consultancy. All rights reserved.","ft.kvkk":"Privacy Notice","ft.privacy":"Privacy Policy",
+
+  "msg.ok":"Thank you! Your application has been received. Our team will contact you within 2 business days.",
+  "msg.ctok":"Thank you! Your message has been sent. We will get back to you within 1 business day.",
+  "msg.bad":"The message could not be sent. Please try again or email us at info@internexus.com.tr.",
+  "msg.sending":"Sending...",
+  "sum.employees":"Employees","sum.revenue":"Turnover","sum.sector":"Industry","sum.services":"Services requested","sum.invest":"Investment"
+};
+
+const TR = {
+  "msg.ok":"Teşekkürler! Başvurunuz bize ulaştı. Ekibimiz 2 iş günü içinde sizinle iletişime geçecek.",
+  "msg.ctok":"Teşekkürler! Mesajınız iletildi. En geç 1 iş günü içinde dönüş yapacağız.",
+  "msg.bad":"Mesaj gönderilemedi. Lütfen tekrar deneyin veya info@internexus.com.tr adresine yazın.",
+  "msg.sending":"Gönderiliyor...",
+  "sum.employees":"Çalışan sayısı","sum.revenue":"Yıllık ciro","sum.sector":"Sektör","sum.services":"Talep edilen hizmet","sum.invest":"Yatırım"
+};
+
+let LANG = 'tr';
+const store = new Map();   // key -> original Turkish text
+const storePh = new Map();
+const storeAttr = new Map();
+
+function captureOriginals(){
+  document.querySelectorAll('[data-i18n]').forEach(el=>{
+    const k = el.getAttribute('data-i18n');
+    const attr = el.getAttribute('data-i18n-attr');
+    if(attr){ if(!storeAttr.has(k)) storeAttr.set(k, el.getAttribute(attr)); }
+    else if(!store.has(k)) store.set(k, el.innerHTML);
+  });
+  document.querySelectorAll('[data-i18n-ph]').forEach(el=>{
+    const k = el.getAttribute('data-i18n-ph');
+    if(!storePh.has(k)) storePh.set(k, el.getAttribute('placeholder'));
+  });
+  // Freeze every <option> value to its Turkish label so that switching
+  // language only changes what the user sees — never the submitted value
+  // and never the current selection.
+  document.querySelectorAll('option').forEach(o=>{
+    if(!o.hasAttribute('value')) o.setAttribute('value', o.textContent.trim());
+  });
+}
+
+function t(key){
+  if(LANG === 'en') return EN[key] !== undefined ? EN[key] : (store.get(key) || TR[key] || key);
+  return store.has(key) ? store.get(key) : (TR[key] || EN[key] || key);
+}
+
+function applyLang(lang){
+  LANG = lang;
+  document.documentElement.lang = lang;
+
+  document.querySelectorAll('[data-i18n]').forEach(el=>{
+    const k = el.getAttribute('data-i18n');
+    const attr = el.getAttribute('data-i18n-attr');
+    if(attr){
+      const val = lang==='en' ? (EN[k] ?? storeAttr.get(k)) : storeAttr.get(k);
+      el.setAttribute(attr, val);
+    } else if (el.tagName === 'TITLE'){
+      document.title = lang==='en' ? (EN[k] ?? store.get(k)) : store.get(k);
+    } else {
+      el.innerHTML = lang==='en' ? (EN[k] ?? store.get(k)) : store.get(k);
+    }
+  });
+
+  document.querySelectorAll('[data-i18n-ph]').forEach(el=>{
+    const k = el.getAttribute('data-i18n-ph');
+    el.setAttribute('placeholder', lang==='en' ? (EN[k] ?? storePh.get(k)) : storePh.get(k));
+  });
+
+  document.querySelectorAll('.lang-btn').forEach(b=>b.classList.toggle('active', b.dataset.lang===lang));
+  try{ localStorage.setItem('inx_lang', lang); }catch(e){}
+}
+
+/* =========================================================
+   2) Header, nav, reveal
+   ========================================================= */
+const header = document.getElementById('header');
+const onScroll = ()=> header.classList.toggle('scrolled', window.scrollY > 40);
+window.addEventListener('scroll', onScroll, {passive:true});
+
+const burger = document.getElementById('burger');
+const nav = document.getElementById('nav');
+burger.addEventListener('click', ()=> nav.classList.toggle('open'));
+nav.addEventListener('click', e=>{ if(e.target.tagName==='A') nav.classList.remove('open'); });
+
+const io = new IntersectionObserver(entries=>{
+  entries.forEach(en=>{ if(en.isIntersecting){ en.target.classList.add('in'); io.unobserve(en.target); } });
+}, {threshold:.12, rootMargin:'0px 0px -40px 0px'});
+document.querySelectorAll('.rv').forEach((el,i)=>{ el.style.transitionDelay = (i%3)*70 + 'ms'; io.observe(el); });
+
+/* =========================================================
+   3) Validation helpers
+   ========================================================= */
+function fieldOf(el){ return el.closest('.field'); }
+function clearErr(el){ const f = fieldOf(el); if(f) f.classList.remove('err'); }
+function setErr(el){ const f = fieldOf(el); if(f) f.classList.add('err'); }
+
+function validateScope(scope){
+  let ok = true, firstBad = null;
+  scope.querySelectorAll('[data-req]').forEach(el=>{
+    const v = (el.value || '').trim();
+    let bad = !v;
+    if(!bad && el.dataset.type === 'email') bad = !/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(v);
+    if(bad){ setErr(el); ok = false; if(!firstBad) firstBad = el; } else clearErr(el);
+  });
+  if(firstBad) firstBad.scrollIntoView({behavior:'smooth', block:'center'});
+  return ok;
+}
+document.addEventListener('input', e=>{
+  if(e.target.matches('[data-req]')) clearErr(e.target);
+});
+
+/* =========================================================
+   4) Multi-step application form
+   ========================================================= */
+const appForm = document.getElementById('appForm');
+const stepDots = [...document.querySelectorAll('#steps .step-dot')];
+let current = 1;
+
+function goStep(n){
+  current = n;
+  document.querySelectorAll('#appForm .fstep').forEach(s=>{
+    s.classList.toggle('active', +s.dataset.step === n);
+  });
+  stepDots.forEach(d=>{
+    const s = +d.dataset.step;
+    d.classList.toggle('active', s === n);
+    d.classList.toggle('done', s < n);
+  });
+  if(n === 3) buildSummary();
+  document.getElementById('basvuru').scrollIntoView({behavior:'smooth', block:'start'});
+}
+
+appForm.addEventListener('click', e=>{
+  const next = e.target.closest('[data-next]');
+  const prev = e.target.closest('[data-prev]');
+  if(next){
+    const scope = appForm.querySelector('.fstep.active');
+    if(validateScope(scope)) goStep(+next.dataset.next);
+  }
+  if(prev) goStep(+prev.dataset.prev);
+});
+
+// checkbox card styling
+document.querySelectorAll('#svcChecks .check').forEach(lab=>{
+  const cb = lab.querySelector('input');
+  const sync = ()=> lab.classList.toggle('on', cb.checked);
+  cb.addEventListener('change', ()=>{
+    sync();
+    document.querySelector('#svcChecks').closest('.field').classList.remove('err');
+  });
+  sync();
+});
+
+function buildSummary(){
+  const g = n => appForm.querySelector('[name="'+n+'"]');
+  const rows = [
+    ['sum.sector',    g('Sektor')?.value],
+    ['sum.employees', g('Calisan Sayisi')?.value],
+    ['sum.revenue',   g('Yillik Ciro')?.value]
+  ].filter(r => r[1]);
+  const box = document.getElementById('appSummary');
+  const list = document.getElementById('summaryList');
+  if(!rows.length){ box.style.display='none'; return; }
+  list.innerHTML = rows.map(r =>
+    '<div class="summary-row"><dt>'+t(r[0])+'</dt><dd>'+r[1]+'</dd></div>'
+  ).join('');
+  box.style.display = 'block';
+}
+
+function showMsg(id, kind, text){
+  const el = document.getElementById(id);
+  el.className = 'form-msg ' + kind;
+  el.textContent = text;
+  el.scrollIntoView({behavior:'smooth', block:'center'});
+}
+
+async function postForm(form){
+  const fd = new FormData(form);
+  // collect multi-checkbox into one readable field
+  const svc = fd.getAll('Hizmet Alanlari');
+  if(svc.length){ fd.delete('Hizmet Alanlari'); fd.append('Hizmet Alanlari', svc.join(', ')); }
+  fd.append('Dil', LANG.toUpperCase());
+  const res = await fetch('https://api.web3forms.com/submit', {method:'POST', body:fd});
+  return res.json();
+}
+
+appForm.addEventListener('submit', async e=>{
+  e.preventDefault();
+  const scope = appForm.querySelector('.fstep.active');
+  let ok = validateScope(scope);
+
+  const checked = appForm.querySelectorAll('#svcChecks input:checked').length;
+  const chkField = document.querySelector('#svcChecks').closest('.field');
+  if(!checked){ chkField.classList.add('err'); ok = false; } else chkField.classList.remove('err');
+
+  const consent = document.getElementById('appConsent');
+  const cErr = document.getElementById('consentErr');
+  if(!consent.checked){ cErr.style.display='block'; ok = false; } else cErr.style.display='none';
+
+  if(!ok) return;
+
+  const btn = document.getElementById('appSubmit');
+  const label = btn.querySelector('span');
+  const original = label.textContent;
+  btn.disabled = true; label.textContent = t('msg.sending');
+
+  try{
+    const data = await postForm(appForm);
+    if(data.success){
+      showMsg('appMsg','ok', t('msg.ok'));
+      appForm.reset();
+      document.querySelectorAll('#svcChecks .check').forEach(l=>l.classList.remove('on'));
+      document.getElementById('appSummary').style.display='none';
+      goStep(1);
+    } else {
+      showMsg('appMsg','bad', t('msg.bad'));
+    }
+  }catch(err){
+    showMsg('appMsg','bad', t('msg.bad'));
+  }finally{
+    btn.disabled = false; label.textContent = original;
+  }
+});
+
+/* =========================================================
+   5) Contact form
+   ========================================================= */
+const ctForm = document.getElementById('ctForm');
+ctForm.addEventListener('submit', async e=>{
+  e.preventDefault();
+  let ok = validateScope(ctForm);
+  const consent = document.getElementById('ctConsent');
+  const cErr = document.getElementById('ctConsentErr');
+  if(!consent.checked){ cErr.style.display='block'; ok = false; } else cErr.style.display='none';
+  if(!ok) return;
+
+  const btn = document.getElementById('ctSubmit');
+  const label = btn.querySelector('span');
+  const original = label.textContent;
+  btn.disabled = true; label.textContent = t('msg.sending');
+
+  try{
+    const data = await postForm(ctForm);
+    if(data.success){ showMsg('ctMsg','ok', t('msg.ctok')); ctForm.reset(); consent.checked = false; }
+    else showMsg('ctMsg','bad', t('msg.bad'));
+  }catch(err){
+    showMsg('ctMsg','bad', t('msg.bad'));
+  }finally{
+    btn.disabled = false; label.textContent = original;
+  }
+});
+
+/* =========================================================
+   6) Boot
+   ========================================================= */
+captureOriginals();
+document.querySelectorAll('.lang-btn').forEach(b=>{
+  b.addEventListener('click', ()=> applyLang(b.dataset.lang));
+});
+// Turkish is the default for every first-time visitor; a previously chosen
+// language is remembered.
+let saved = 'tr';
+try{ const s = localStorage.getItem('inx_lang'); if(s === 'tr' || s === 'en') saved = s; }catch(e){}
+applyLang(saved);
+onScroll();
+</script>
+</body>
+</html>
